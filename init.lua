@@ -1,2 +1,2 @@
 vim.loader.enable()
-require("kali.core")
+require("simon.core")
